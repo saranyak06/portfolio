@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Saranya Katta - Computer Science Student & Web Developer Portfolio">
+    <meta name="keywords" content="Saranya Katta, Computer Science, Web Developer, Python, Java, Portfolio">
+    <meta name="author" content="Saranya Katta">
+
+    <title>Saranya Katta | Projects</title>
+
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+
+<body>
+    <!-- Side Navigation -->
+    <nav class="side-nav" id="sideNav">
+        <div class="nav-brand">
+            <div class="brand-circle">SK</div>
+            <h2 class="brand-name">Saranya</h2>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="index.html" class="nav-item">
+                    <i class="fas fa-home"></i>
+                    <span>Home</span>
+                </a></li>
+            <li><a href="about.html" class="nav-item">
+                    <i class="fas fa-user"></i>
+                    <span>About</span>
+                </a></li>
+            <li><a href="skills.html" class="nav-item">
+                    <i class="fas fa-code"></i>
+                    <span>Skills</span>
+                </a></li>
+            <li><a href="projects.html" class="nav-item active">
+                    <i class="fas fa-briefcase"></i>
+                    <span>Projects</span>
+                </a></li>
+            <li><a href="education.html" class="nav-item">
+                    <i class="fas fa-graduation-cap"></i>
+                    <span>Education</span>
+                </a></li>
+            <li><a href="contact.html" class="nav-item">
+                    <i class="fas fa-envelope"></i>
+                    <span>Contact</span>
+                </a></li>
+        </ul>
+
+        <div class="theme-switcher">
+            <button class="theme-btn" id="themeBtn">
+                <i class="fas fa-moon theme-icon"></i>
+            </button>
+        </div>
+    </nav>
+
+    <!-- Mobile Menu Toggle -->
+    <button class="mobile-nav-toggle" id="mobileNavToggle">
+        <i class="fas fa-bars"></i>
+    </button>
+
+    <!-- Main Content Container -->
+    <main class="main-content">
+
+        <!-- PROJECTS SECTION -->
+        <section class="section projects-section" id="projects">
+            <div class="section-header">
+                <span class="section-label">My Work</span>
+                <h2 class="section-title">Featured Projects</h2>
+            </div>
+
+            <div class="projects-grid">
+                <div class="project-item">
+                    <div class="project-img-wrapper">
+                        <img src="project-1.png" alt="Portfolio">
+                        <div class="project-overlay-hover">
+                            <a href="#" class="project-link-icon"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <h3 class="project-title">Portfolio</h3>
+                        <p class="project-description">
+                            Modern and responsive personal portfolio website showcasing skills, projects, and
+                            experience.
+                            Features smooth animations, dark mode toggle, and a fully functional contact form.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-img-wrapper">
+                        <img src="project-2.jpg" alt="Konaseema">
+                        <div class="project-overlay-hover">
+                            <a href=" https://saranyak06.github.io/konaseema/" class="project-link-icon"><i
+                                    class="fas fa-external-link-alt"></i></a>
+                            <a href=" https://saranyak06.github.io/konaseema/" class="project-link-icon"><i
+                                    class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">UI/UX</span>
+                        </div>
+                        <h3 class="project-title">Explore Konaseema</h3>
+                        <p class="project-description">
+                            Interactive tourism website showcasing the natural beauty, cultural heritage, and
+                            attractions
+                            of Konaseema region. Features immersive galleries, location guides, and travel information.
+                        </p>
+                    </div>
+                </div>
+
+                <div class="project-item">
+                    <div class="project-img-wrapper">
+                        <img src="project-3.jfif" alt="Streaming Website">
+                        <div class="project-overlay-hover">
+                            <a href="#" class="project-link-icon"><i class="fas fa-external-link-alt"></i></a>
+                            <a href="#" class="project-link-icon"><i class="fab fa-github"></i></a>
+                        </div>
+                    </div>
+                    <div class="project-info">
+                        <div class="project-tags">
+                            <span class="tag">HTML/CSS</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">Responsive</span>
+                        </div>
+                        <h3 class="project-title">Streaming Website</h3>
+                        <p class="project-description">
+                            filmx-inspired streaming platform featuring dynamic content browsing, custom video player,
+                            user authentication, and watchlist functionality. Built with modern web technologies.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="footer">
+            <p>&copy; 2026 Saranya Katta.</p>
+        </footer>
+    </main>
+
+    <!-- Scroll Progress Bar -->
+    <div class="scroll-progress" id="scrollProgress"></div>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
